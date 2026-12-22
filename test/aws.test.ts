@@ -31,7 +31,7 @@ describe('Get parameter tests', () => {
     /* eslint-disable */
     // We need a floating promise to check if it is rejected with the correct error message
     const param = AWS.getParameter('/cdk/path/to/ssm/param');
-    expect(param).rejects.toThrowError('No parameter value found');
+    expect(param).rejects.toThrow('No parameter value found');
     /* eslint-enable */
   });
 
@@ -41,7 +41,7 @@ describe('Get parameter tests', () => {
     /* eslint-disable */
     // We need a floating promise to check if it is rejected with the correct error message
     const param = AWS.getParameter('/cdk/path/to/ssm/param');
-    expect(param).rejects.toThrowError('Rejected');
+    expect(param).rejects.toThrow('Rejected');
     /* eslint-enable */
   });
 
@@ -67,7 +67,7 @@ describe('Get secret tests', () => {
     /* eslint-disable */
     // We need a floating promise to check if it is rejected with the correct error message
     const secret = AWS.getSecret('/cdk/path/to/ssm/param');
-    expect(secret).rejects.toThrowError('No secret value found');
+    expect(secret).rejects.toThrow('No secret value found');
     /* eslint-enable */
   });
 
@@ -77,7 +77,7 @@ describe('Get secret tests', () => {
     /* eslint-disable */
     // We need a floating promise to check if it is rejected with the correct error message
     const secret = AWS.getSecret('/cdk/path/to/ssm/param');
-    expect(secret).rejects.toThrowError('Rejected');
+    expect(secret).rejects.toThrow('Rejected');
     /* eslint-enable */
   });
 

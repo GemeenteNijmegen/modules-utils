@@ -26,11 +26,11 @@
     "projen": "projen"
   },
   "devDependencies": {
-    "@gemeentenijmegen/projen-project-type": "^1.16.5",
+    "@gemeentenijmegen/projen-project-type": "^1.16.7",
     "@stylistic/eslint-plugin": "^2",
     "@testcontainers/localstack": "^10.28.0",
-    "@types/jest": "^28.1.8",
-    "@types/node": "^22",
+    "@types/jest": "^30",
+    "@types/node": "ts6.0",
     "@typescript-eslint/eslint-plugin": "^8",
     "@typescript-eslint/parser": "^8",
     "aws-sdk-client-mock": "^2.2.0",
@@ -39,19 +39,19 @@
     "eslint": "^9",
     "eslint-import-resolver-typescript": "^2.7.1",
     "eslint-plugin-import": "^2.32.0",
-    "jest": "^29",
+    "jest": "^30",
     "jest-junit": "^17",
-    "projen": "^0.105.18",
-    "ts-jest": "^29.4.15",
+    "projen": "^0.105.44",
+    "ts-jest": "^29",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "~6.0.0"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1183.0",
-    "@aws-sdk/client-secrets-manager": "^3.1183.0",
-    "@aws-sdk/client-ssm": "^3.1183.0",
-    "@aws-sdk/s3-request-presigner": "^3.1183.0",
-    "@types/aws-lambda": "^8.10.164"
+    "@aws-sdk/client-s3": "^3.1195.0",
+    "@aws-sdk/client-secrets-manager": "^3.1195.0",
+    "@aws-sdk/client-ssm": "^3.1195.0",
+    "@aws-sdk/s3-request-presigner": "^3.1195.0",
+    "@types/aws-lambda": "^8.10.166"
   },
   "devEngines": {
     "packageManager": {
